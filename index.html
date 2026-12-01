@@ -7,12 +7,13 @@
 <meta name="description" content="Apartamentos frente mar em Balneário Camboriú com anfitrião Superhost (4,97 em 151 avaliações) e gestão completa de Airbnb para proprietários. Corretor CRECI-SC 72771-F.">
 <meta property="og:title" content="Bruno Fogaça | Corretor e Gestor em Balneário Camboriú">
 <meta property="og:description" content="4,97 de média em 151 avaliações no Airbnb. Hospedagem frente mar e gestão completa do seu imóvel.">
-<meta property="og:image" content="img/hero.webp">
+<meta property="og:image" content="img/hero-video.webp">
 <meta name="theme-color" content="#0B1A2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-video.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-video-m.webp" media="(max-width:760px)" fetchpriority="high">
 <style>
 /*
   Psicologia das cores
@@ -78,9 +79,9 @@ h2 em,h1 em{font-style:italic;color:var(--champ)}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);padding:140px 0 56px;overflow:hidden;background:var(--navy)}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero picture img{transform:scale(1.04);animation:respira 18s ease-in-out infinite alternate}
-@keyframes respira{to{transform:scale(1.11)}}
+.hero picture,.hero picture img,.hero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-v{opacity:0;transition:opacity .8s}
+.hero-v.pronto{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,46,.62) 0%,rgba(11,26,46,.15) 35%,rgba(11,26,46,.55) 62%,rgba(11,26,46,.96) 100%)}
 .hero .wrap{position:relative;z-index:2}
 .selo{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(11,26,46,.55);border:1px solid rgba(226,200,147,.35);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;margin-bottom:26px}
@@ -307,9 +308,10 @@ footer.rod nav{display:flex;gap:20px;flex-wrap:wrap}
 <main>
 <section class="hero" id="inicio">
   <picture>
-    <source media="(max-width:760px)" srcset="img/hero-m.webp">
-    <img src="img/hero.webp" alt="Sala de estar de apartamento frente mar em Balneário Camboriú, com vista para a praia" fetchpriority="high">
+    <source media="(max-width:760px)" srcset="img/hero-video-m.webp">
+    <img src="img/hero-video.webp" alt="Apartamento frente mar em Balneário Camboriú, com a sacada de vidro aberta para a praia" fetchpriority="high">
   </picture>
+  <video class="hero-v" id="heroV" muted loop playsinline preload="none" aria-hidden="true"></video>
   <div class="wrap">
     <div class="selo"><i>★</i> Superhost no Airbnb · 4,97 em 151 avaliações</div>
     <h1>Balneário Camboriú de frente para o mar, <em>sem preocupação.</em></h1>
@@ -732,6 +734,16 @@ footer.rod nav{display:flex;gap:20px;flex-wrap:wrap}
   const topo = document.getElementById('topo'), zap = document.getElementById('zap');
   const rolar = () => { const y = scrollY; topo.classList.toggle('cheio', y > 40); zap.classList.toggle('vis', y > innerHeight * .8); };
   addEventListener('scroll', rolar, { passive: true }); rolar();
+
+  // vídeo do topo: versão vertical no celular, horizontal no computador; parado se o usuário pede menos movimento
+  const hv = document.getElementById('heroV');
+  if (hv && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const m = matchMedia('(max-width:760px)').matches;
+    hv.poster = m ? 'img/hero-video-m.webp' : 'img/hero-video.webp';
+    hv.src = m ? 'video/hero-m.mp4' : 'video/hero.mp4';
+    hv.addEventListener('playing', () => hv.classList.add('pronto'), { once: true });
+    hv.play().catch(() => {});
+  }
 
   // revelar com cascata
   const els = document.querySelectorAll('.revelar');
