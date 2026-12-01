@@ -87,7 +87,7 @@ h2 em,h1 em{font-style:italic;color:var(--champ)}
 .hero .wrap{position:relative;z-index:2}
 .selo{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(11,26,46,.55);border:1px solid rgba(226,200,147,.35);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;margin-bottom:26px}
 .selo i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--champ);color:var(--navy);font-style:normal;font-size:.8rem}
-.hero h1{font-size:clamp(2.5rem,6.2vw,4.9rem);max-width:17ch;color:#fff;text-shadow:0 2px 24px rgba(5,12,22,.75),0 1px 3px rgba(5,12,22,.6)}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.4rem);max-width:15ch;margin-bottom:26px;color:#fff;text-shadow:0 2px 24px rgba(5,12,22,.75),0 1px 3px rgba(5,12,22,.6)}
 .hero h1 em{color:var(--champ-2);font-weight:400}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,26,46,.35) 0%,rgba(11,26,46,.1) 40%,transparent 60%)}
 .hero p.lead{color:#D9E0EA;margin:22px 0 26px;max-width:52ch}
@@ -159,14 +159,12 @@ h2 em,h1 em{font-style:italic;color:var(--champ)}
 .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--champ-2)}
 .ico svg{width:22px;height:22px}
 .ico.go{background:var(--go);color:#fff}
-.chk{margin-top:36px;display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:stretch}
-.chk-h{background:var(--navy);color:var(--ivory);border-radius:var(--r-sm);padding:16px 18px;text-align:center;min-width:92px;display:flex;flex-direction:column;justify-content:center}
-.chk-h b{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1;color:var(--champ-2)}
-.chk-h span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#AFBACB;margin-top:6px}
-.chk-t{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:16px 18px}
+.chk{margin-top:36px;display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:18px 20px}
+.chk-i{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--champ-2)}
+.chk-i svg{width:24px;height:24px}
 .chk-t h3{font-family:var(--sans);font-size:.98rem;font-weight:800;letter-spacing:0}
 .chk-t p{font-size:.88rem;color:var(--muted);margin-top:4px}
-@media (max-width:520px){.chk{grid-template-columns:1fr 1fr}.chk-t{grid-column:span 2}}
+.chk-t p b{color:var(--ink)}
 @media (max-width:860px){.exp-grid{grid-template-columns:1fr}.exp-foto .flut{right:12px}}
 @media (max-width:520px){.pilares{grid-template-columns:1fr}}
 
@@ -273,9 +271,11 @@ details p{margin-top:12px;color:var(--muted);max-width:62ch}
 @media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
 
 /* final */
-.final{position:relative;color:var(--ivory);text-align:center;overflow:hidden;background:var(--navy)}
-.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
-.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,26,46,.38),rgba(11,26,46,.88) 78%)}
+.final{position:relative;color:var(--ivory);text-align:center;overflow:hidden;background:var(--navy);min-height:clamp(420px,62vh,640px);display:flex;align-items:flex-end;padding-bottom:56px}
+.final .local{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:var(--champ-2);text-shadow:0 1px 8px rgba(5,12,22,.8)}
+.final .local svg{width:17px;height:17px}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1}
+.final::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,46,.15) 0%,rgba(11,26,46,0) 40%,rgba(11,26,46,.75) 100%)}
 .final h2,.final .lead,.final .kicker{text-shadow:0 2px 18px rgba(5,12,22,.85),0 1px 3px rgba(5,12,22,.7)}
 .final .wrap{position:relative;z-index:2}
 .final h2{font-size:clamp(2.6rem,6.6vw,5.2rem);max-width:15ch;margin:0 auto}
@@ -384,6 +384,18 @@ footer.rod .feito img{height:19px;width:auto}
 .carr-pts button[aria-current="true"]{background:var(--champ);width:24px;border-radius:9px}
 
 .so-leitor{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* proprietários reorganizado */
+.dor{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
+.dor .custos{margin-top:0}
+.bloco-cab{margin:72px 0 26px;max-width:760px}
+.bloco-cab h3{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+.bloco-cab h3 em{font-style:italic;color:var(--champ)}
+#proprietarios .servicos{grid-template-columns:repeat(3,1fr)}
+.garantias{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.garantias .cobra{margin-top:0;align-items:start}
+@media (max-width:960px){.dor{grid-template-columns:1fr}#proprietarios .servicos{grid-template-columns:1fr 1fr}.garantias{grid-template-columns:1fr}}
+@media (max-width:520px){#proprietarios .servicos{grid-template-columns:1fr}}
+
 /* seletor de público no topo */
 .publico{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;max-width:820px}
 .pub{display:flex;gap:16px;align-items:center;padding:20px 22px;border-radius:var(--r);border:1px solid rgba(247,243,236,.28);background:rgba(11,26,46,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .2s,background .2s,border-color .2s}
@@ -523,7 +535,7 @@ footer.rod .feito img{height:19px;width:auto}
   </picture>
   <div class="wrap">
     <div class="selo"><i>★</i> Superhost no Airbnb · 4,97 em 151 avaliações</div>
-    <h1 class="so-leitor">Bruno Fogaça: hospedagem frente mar e gestão de imóveis em Balneário Camboriú</h1>
+    <h1>Apartamentos de alto padrão, <em>de frente para o mar.</em></h1>
     <div class="publico">
       <a class="pub prin" href="#proprietarios"><span class="em" aria-hidden="true">🔑</span><span><b>Tenho um imóvel em BC para temporada</b><small>Gestão completa no Airbnb, você não atende nenhum hóspede</small></span><span class="seta" aria-hidden="true">→</span></a>
       <a class="pub" href="#hospedagens"><span class="em" aria-hidden="true">🏖️</span><span><b>Quero me hospedar</b><small>10 apartamentos, quase todos frente mar</small></span><span class="seta" aria-hidden="true">→</span></a>
@@ -561,6 +573,158 @@ footer.rod .feito img{height:19px;width:auto}
     <span><em>“Pode parar de procurar e fique nesse.”</em> Fabricio</span>
   </div>
 </div>
+
+<!-- PROPRIETÁRIOS -->
+<section id="proprietarios">
+  <div class="wrap">
+    <!-- 1. a dor -->
+    <div class="dor revelar">
+      <div>
+        <span class="kicker">Para proprietários · locação de curta duração</span>
+        <h2>Seu imóvel parado <em>te cobra todo mês.</em></h2>
+        <p class="prom">Transforme seu apartamento em renda, sem atender nenhum hóspede.</p>
+        <p class="lead" style="margin-top:16px">Condomínio, água, luz e internet continuam chegando com o apartamento vazio. E a maresia, o mofo e a poeira vão desgastando o que você conquistou. O Bruno cuida de tudo no Airbnb, com transparência, pra ele trabalhar por você.</p>
+      </div>
+        <div class="custos" aria-label="Custos de um imóvel parado">
+          <div>Condomínio<span>todo mês</span></div>
+          <div>Água, luz e internet<span>todo mês</span></div>
+          <div>Maresia, mofo e poeira<span>todo dia</span></div>
+        </div>
+    </div>
+
+    <!-- 2. o que o Bruno faz -->
+    <div class="bloco-cab revelar"><span class="kicker">O que o Bruno faz</span><h3>Tudo que o seu imóvel precisa pra render, <em>sem você atender ninguém.</em></h3></div>
+    <div class="revelar">
+        <div class="servicos">
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Precificação inteligente</h3><p>Valores ajustados por demanda, eventos e temporada, buscando a melhor rentabilidade.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>Anúncio e fotos</h3><p>Anúncio completo, fotos profissionais e título pensado pro algoritmo do Airbnb.</p></div>
+          <div class="serv"><div class="ico go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Atendimento 24/7</h3><p>Mensagens com hóspedes e qualquer imprevisto, com suporte humano a qualquer hora.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Check-in, check-out e vistoria</h3><p>Recepção presencial do hóspede e vistoria a cada saída.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Enxoval linha hotelaria</h3><p>Cama e banho no padrão que os hóspedes elogiam nas avaliações.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Manutenção periódica</h3><p>Prestadores de confiança e o imóvel conservado entre uma reserva e outra.</p></div>
+        </div>
+    </div>
+
+    <!-- 3. cobrança e proteção -->
+    <div class="garantias revelar">
+        <div class="cobra">
+          <div class="pct" aria-hidden="true">%</div>
+          <div><h3>Você só paga uma porcentagem sobre o que o imóvel render.</h3><p>Sem mensalidade e sem custo fixo de gestão. Se o imóvel não fatura, você não paga a gestão.</p></div>
+        </div>
+        <div class="cobra prot">
+          <div class="pct" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>Proteção de até US$ 3 milhões contra danos.</h3><p>No Airbnb, o AirCover para anfitriões cobre danos causados por hóspedes em até US$ 3 milhões, coisa que o aluguel tradicional no boca a boca não tem. A locação também pode ser feita por contrato. Em qualquer modalidade, o Bruno recomenda que o proprietário contrate um seguro do imóvel para danos causados por hóspedes.</p></div>
+        </div>
+    </div>
+
+    <!-- 4. como é a gestão -->
+    <div class="carr revelar" id="gestao">
+      <div class="carr-cab">
+        <div><h3>A gestão do Bruno em 7 passos</h3><p>Arraste pro lado ou use as setas.</p></div>
+        <div class="carr-nav"><button type="button" id="carrAnt" aria-label="Slide anterior">←</button><button type="button" id="carrProx" aria-label="Próximo slide">→</button></div>
+      </div>
+      <div class="trilha" id="trilha" tabindex="0" aria-label="Carrossel: gestão de imóveis por temporada com o Bruno">
+        <article class="sl s1"><img src="img/im-alto-padrao.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
+          <div class="mar">Bruno Fogaça<small>Corretor &amp; Gestor · BC</small></div>
+          <h4>Gestão profissional de imóveis por temporada</h4><div class="fio"></div>
+          <p>Mais rentabilidade e menos preocupação para o proprietário.</p></div><span class="num">01/07</span></article>
+
+        <article class="sl s2"><img src="img/bruno.webp" alt="Bruno Fogaça" loading="lazy"><div class="vel"></div><div class="ct">
+          <h4>Quem cuida do seu imóvel</h4><div class="fio"></div>
+          <p>Sou Bruno Fogaça, corretor de imóveis (CRECI-SC 72771-F) e anfitrião Superhost. Faço a gestão de imóveis por temporada em Balneário Camboriú e região.</p>
+          <p style="margin-top:3cqw">Pra mim, hospedar bem vai além de um apartamento bonito: está no cuidado com cada detalhe e na experiência de quem chega.</p>
+          <div class="ass">Bruno Fogaça<small>Corretor e gestor</small></div></div><span class="num">02/07</span></article>
+
+        <article class="sl s3"><img src="img/im-aconchegante.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
+          <h4>Resultados que <em>dão confiança</em></h4>
+          <p style="margin-top:3cqw;width:60%">Números do perfil do Bruno no Airbnb.</p>
+          <div class="kp">
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span><b>151</b>avaliações</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span><b>4,97</b>nota média</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span><b>Superhost</b>há 2 anos</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span><b>10</b>imóveis sob gestão</span></div>
+          </div>
+          <p class="rod">Experiência e dedicação que fazem a diferença.</p></div><span class="num">03/07</span></article>
+
+        <article class="sl s4"><img src="img/d-suite.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
+          <h4>Como funciona <em>a gestão</em></h4>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><div><b>Anúncio otimizado</b><span>Título e descrição pra atrair a reserva certa</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><div><b>Fotos profissionais</b><span>O imóvel apresentado da melhor forma</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>Preço dinâmico</b><span>Ajuste por demanda, eventos e temporada</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Atendimento ao hóspede</b><span>Resposta em até 1 hora, a qualquer hora</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>Reservas e check-in</b><span>Recepção pessoal e check-out organizado</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><div><b>Limpeza e enxoval</b><span>Padrão hotelaria a cada saída</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><div><b>Manutenção</b><span>Prestadores de confiança e vistoria</span></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><div><b>Avaliações</b><span>Acompanhamento pra manter a nota alta</span></div></li>
+          </ul></div><span class="num">04/07</span></article>
+
+        <article class="sl s5"><div class="ct">
+          <h4>Seu imóvel continua <em>sendo seu.</em></h4>
+          <div class="flu">
+            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></i><b>Você, o proprietário</b><span>Acompanha tudo e usa o imóvel quando quiser</span></div>
+            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></i><b>O Bruno na gestão</b><span>Cuida da estratégia, do preço e da operação</span></div>
+            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></i><b>Operação completa</b><span>Hóspedes, limpeza e manutenção</span></div>
+            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 17v-4M12 17V9M16 17v-6"/></svg></i><b>Relatório do período</b><span>Reservas, valores e despesas</span></div>
+          </div>
+          <div class="ben">
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Mais rentabilidade</b><span>Diárias bem precificadas e mais ocupação</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Mais tempo</b><span>Sem atender hóspede nenhum</span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><b>Imóvel valorizado</b><span>Bem cuidado e com manutenção em dia</span></div>
+          </div></div><span class="num">05/07</span></article>
+
+        <article class="sl s6"><img src="img/s-cozinha.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
+          <h4>Estratégia, cuidado e <em>hospitalidade</em> em cada detalhe</h4>
+          <p style="margin-top:4cqw">Mais do que gestão: um jeito de receber bem.</p></div><span class="num">06/07</span></article>
+
+        <article class="sl s7"><img src="img/im-premium.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
+          <h4>Vamos conversar sobre <em>o seu imóvel?</em></h4>
+          <p style="margin-top:4cqw">Peça uma avaliação sem compromisso e veja quanto o seu imóvel pode render na temporada com o Bruno.</p>
+          <a class="bt" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20o%20carrossel%20da%20gest%C3%A3o%20no%20site%20e%20quero%20conversar%20sobre%20o%20meu%20im%C3%B3vel." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Falar com o Bruno</a></div><span class="num">07/07</span></article>
+      </div>
+      <div class="carr-pts" id="carrPts"></div>
+    </div>
+
+    <!-- 5. resultado real -->
+    <div class="caso-g revelar">
+      <img src="img/im-churrasqueira.webp" alt="Sala com vista para o mar do apartamento que entrou no ar em abril de 2026" loading="lazy">
+      <div class="txt">
+        <small>Caso real · imóvel no ar em 18/04/2026</small>
+        <h3>Começou do zero. Poucos meses depois, selo dourado.</h3>
+        <ul>
+          <li>9 avaliações consecutivas com nota máxima</li>
+          <li>Selo Preferido dos Hóspedes Dourado</li>
+          <li>Entre as Top 10 acomodações do Airbnb em avaliação, confiabilidade e experiência</li>
+        </ul>
+        <div class="nums"><div><b>5,0</b><span>nota média</span></div><div><b>9</b><span>avaliações 5 estrelas</span></div><div><b>Top 10</b><span>no Airbnb</span></div></div>
+      </div>
+    </div>
+
+    <!-- 6. como começar -->
+    <div class="bloco-cab revelar" style="margin-top:64px"><span class="kicker">Como começar</span><h3>Do primeiro contato ao imóvel no ar, <em>em 4 passos.</em></h3></div>
+    <div class="passos" data-grupo style="margin-top:0">
+      <div class="passo revelar"><h3>Conversa</h3><p>Você conta sobre o imóvel pelo WhatsApp e o Bruno avalia o potencial dele na temporada.</p></div>
+      <div class="passo revelar"><h3>Preparação</h3><p>Enxoval, ajustes, fotos e anúncio montados pra entrar no ar bem posicionado.</p></div>
+      <div class="passo revelar"><h3>Operação completa</h3><p>Reservas, hóspedes, limpeza, check-in e vistoria. Você não precisa atender ninguém.</p></div>
+      <div class="passo revelar"><h3>Transparência</h3><p>Gestão com transparência e responsabilidade: você sabe o que acontece com o seu imóvel.</p></div>
+    </div>
+    <div class="avaliar revelar" id="avaliar">
+      <div>
+        <span class="kicker">Avaliação do seu imóvel</span>
+        <h3>Quanto o seu apartamento pode render na temporada?</h3>
+        <p>Preencha em 20 segundos. O WhatsApp abre com a mensagem pronta e o Bruno responde em até 1 hora com a avaliação.</p>
+      </div>
+      <form id="formAval">
+        <label class="full">Prédio ou endereço<input name="predio" required placeholder="Ex.: Ed. Solar, Rua 2000" autocomplete="street-address"></label>
+        <label>Região<select name="regiao"><option>Frente mar</option><option>Quadra mar</option><option>Av. Brasil à 3ª Av.</option><option>3ª à 4ª Avenida</option><option>Outra região</option></select></label>
+        <label>Quartos<select name="quartos"><option>1 quarto</option><option selected>2 quartos</option><option>3 quartos</option><option>4 quartos</option><option>5 ou mais</option></select></label>
+        <label class="full">Seu nome<input name="nome" placeholder="Opcional" autocomplete="name"></label>
+        <button type="submit" class="btn btn-go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg> Pedir avaliação no WhatsApp</button>
+        <div class="obs">Sem compromisso · Corretor CRECI-SC 72771-F</div>
+      </form>
+    </div>
+  </div>
+</section>
 
 <!-- HOSPEDAGENS -->
 <section id="hospedagens">
@@ -655,7 +819,7 @@ footer.rod .feito img{height:19px;width:auto}
 <section class="exp">
   <div class="wrap exp-grid">
     <div class="exp-foto revelar" data-revelar="esquerda">
-      <img src="img/x-sala.webp" alt="Sala de estar de apartamento frente mar, com vista para a praia" loading="lazy">
+      <img src="img/x-sacada-hd.webp" alt="Sacada frente mar com vista da orla e da roda-gigante" loading="lazy">
       <div class="flut"><b>Online agora</b>Taxa de resposta de 100%, em até 1 hora. Pelo Airbnb ou pelo WhatsApp.</div>
     </div>
     <div class="revelar">
@@ -688,151 +852,9 @@ footer.rod .feito img{height:19px;width:auto}
         </div>
       </div>
       <div class="chk">
-        <div class="chk-h"><b>16h</b><span>check-in</span></div>
-        <div class="chk-h"><b>10h</b><span>checkout</span></div>
-        <div class="chk-t"><h3>Como funciona o check-in?</h3><p>O Bruno te recebe no imóvel no horário combinado, entrega as chaves e mostra o funcionamento do apartamento. É só avisar com antecedência o horário previsto de chegada.</p></div>
+        <div class="chk-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div class="chk-t"><h3>Como funciona o check-in?</h3><p><b>Check-in a partir das 16h e checkout até as 10h.</b> O Bruno te recebe no imóvel no horário combinado, entrega as chaves e mostra o funcionamento do apartamento. É só avisar com antecedência o horário previsto de chegada.</p></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROPRIETÁRIOS -->
-<section id="proprietarios">
-  <div class="wrap">
-    <div class="prop-grid">
-      <div class="revelar">
-        <span class="kicker">Para proprietários · locação de curta duração</span>
-        <h2>Seu imóvel parado <em>te cobra todo mês.</em></h2>
-        <p class="prom">Transforme seu apartamento em renda, sem atender nenhum hóspede.</p>
-        <p class="lead" style="margin-top:16px">Condomínio, água, luz e internet continuam chegando com o apartamento vazio. E a maresia, o mofo e a poeira vão desgastando o que você conquistou. O Bruno cuida de tudo no Airbnb, com transparência, pra ele trabalhar por você.</p>
-        <div class="custos" aria-label="Custos de um imóvel parado">
-          <div>Condomínio<span>todo mês</span></div>
-          <div>Água, luz e internet<span>todo mês</span></div>
-          <div>Maresia, mofo e poeira<span>todo dia</span></div>
-        </div>
-        <div class="cobra prot" style="margin-top:22px">
-          <div class="pct" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-          <div><h3>Proteção de até US$ 3 milhões contra danos.</h3><p>No Airbnb, o AirCover para anfitriões cobre danos causados por hóspedes em até US$ 3 milhões, coisa que o aluguel tradicional no boca a boca não tem. A locação também pode ser feita por contrato. Em qualquer modalidade, o Bruno recomenda que o proprietário contrate um seguro do imóvel para danos causados por hóspedes.</p></div>
-        </div>
-      </div>
-      <div class="revelar">
-        <div class="servicos">
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Precificação inteligente</h3><p>Valores ajustados por demanda, eventos e temporada, buscando a melhor rentabilidade.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>Anúncio e fotos</h3><p>Anúncio completo, fotos profissionais e título pensado pro algoritmo do Airbnb.</p></div>
-          <div class="serv"><div class="ico go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Atendimento 24/7</h3><p>Mensagens com hóspedes e qualquer imprevisto, com suporte humano a qualquer hora.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Check-in, check-out e vistoria</h3><p>Recepção presencial do hóspede e vistoria a cada saída.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Enxoval linha hotelaria</h3><p>Cama e banho no padrão que os hóspedes elogiam nas avaliações.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Manutenção periódica</h3><p>Prestadores de confiança e o imóvel conservado entre uma reserva e outra.</p></div>
-        </div>
-        <div class="cobra">
-          <div class="pct" aria-hidden="true">%</div>
-          <div><h3>Você só paga uma porcentagem sobre o que o imóvel render.</h3><p>Sem mensalidade e sem custo fixo de gestão. Se o imóvel não fatura, você não paga a gestão.</p></div>
-        </div>
-      </div>
-    </div>
-
-
-    <div class="carr revelar" id="gestao">
-      <div class="carr-cab">
-        <div><h3>A gestão do Bruno em 7 passos</h3><p>Arraste pro lado ou use as setas.</p></div>
-        <div class="carr-nav"><button type="button" id="carrAnt" aria-label="Slide anterior">←</button><button type="button" id="carrProx" aria-label="Próximo slide">→</button></div>
-      </div>
-      <div class="trilha" id="trilha" tabindex="0" aria-label="Carrossel: gestão de imóveis por temporada com o Bruno">
-        <article class="sl s1"><img src="img/im-alto-padrao.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
-          <div class="mar">Bruno Fogaça<small>Corretor &amp; Gestor · BC</small></div>
-          <h4>Gestão profissional de imóveis por temporada</h4><div class="fio"></div>
-          <p>Mais rentabilidade e menos preocupação para o proprietário.</p></div><span class="num">01/07</span></article>
-
-        <article class="sl s2"><img src="img/bruno.webp" alt="Bruno Fogaça" loading="lazy"><div class="vel"></div><div class="ct">
-          <h4>Quem cuida do seu imóvel</h4><div class="fio"></div>
-          <p>Sou Bruno Fogaça, corretor de imóveis (CRECI-SC 72771-F) e anfitrião Superhost. Faço a gestão de imóveis por temporada em Balneário Camboriú e região.</p>
-          <p style="margin-top:3cqw">Pra mim, hospedar bem vai além de um apartamento bonito: está no cuidado com cada detalhe e na experiência de quem chega.</p>
-          <div class="ass">Bruno Fogaça<small>Corretor e gestor</small></div></div><span class="num">02/07</span></article>
-
-        <article class="sl s3"><img src="img/im-aconchegante.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
-          <h4>Resultados que <em>dão confiança</em></h4>
-          <p style="margin-top:3cqw;width:60%">Números do perfil do Bruno no Airbnb.</p>
-          <div class="kp">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span><b>151</b>avaliações</span></div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span><b>4,97</b>nota média</span></div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span><b>Superhost</b>há 2 anos</span></div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span><b>10</b>imóveis sob gestão</span></div>
-          </div>
-          <p class="rod">Experiência e dedicação que fazem a diferença.</p></div><span class="num">03/07</span></article>
-
-        <article class="sl s4"><img src="img/d-suite.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
-          <h4>Como funciona <em>a gestão</em></h4>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><div><b>Anúncio otimizado</b><span>Título e descrição pra atrair a reserva certa</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><div><b>Fotos profissionais</b><span>O imóvel apresentado da melhor forma</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>Preço dinâmico</b><span>Ajuste por demanda, eventos e temporada</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Atendimento ao hóspede</b><span>Resposta em até 1 hora, a qualquer hora</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>Reservas e check-in</b><span>Recepção pessoal e check-out organizado</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><div><b>Limpeza e enxoval</b><span>Padrão hotelaria a cada saída</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><div><b>Manutenção</b><span>Prestadores de confiança e vistoria</span></div></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><div><b>Avaliações</b><span>Acompanhamento pra manter a nota alta</span></div></li>
-          </ul></div><span class="num">04/07</span></article>
-
-        <article class="sl s5"><div class="ct">
-          <h4>Seu imóvel continua <em>sendo seu.</em></h4>
-          <div class="flu">
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></i><b>Você, o proprietário</b><span>Acompanha tudo e usa o imóvel quando quiser</span></div>
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></i><b>O Bruno na gestão</b><span>Cuida da estratégia, do preço e da operação</span></div>
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></i><b>Operação completa</b><span>Hóspedes, limpeza e manutenção</span></div>
-            <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 17v-4M12 17V9M16 17v-6"/></svg></i><b>Relatório do período</b><span>Reservas, valores e despesas</span></div>
-          </div>
-          <div class="ben">
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Mais rentabilidade</b><span>Diárias bem precificadas e mais ocupação</span></div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Mais tempo</b><span>Sem atender hóspede nenhum</span></div>
-            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><b>Imóvel valorizado</b><span>Bem cuidado e com manutenção em dia</span></div>
-          </div></div><span class="num">05/07</span></article>
-
-        <article class="sl s6"><img src="img/s-cozinha.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
-          <h4>Estratégia, cuidado e <em>hospitalidade</em> em cada detalhe</h4>
-          <p style="margin-top:4cqw">Mais do que gestão: um jeito de receber bem.</p></div><span class="num">06/07</span></article>
-
-        <article class="sl s7"><img src="img/im-premium.webp" alt="" loading="lazy"><div class="vel"></div><div class="ct">
-          <h4>Vamos conversar sobre <em>o seu imóvel?</em></h4>
-          <p style="margin-top:4cqw">Peça uma avaliação sem compromisso e veja quanto o seu imóvel pode render na temporada com o Bruno.</p>
-          <a class="bt" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20o%20carrossel%20da%20gest%C3%A3o%20no%20site%20e%20quero%20conversar%20sobre%20o%20meu%20im%C3%B3vel." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Falar com o Bruno</a></div><span class="num">07/07</span></article>
-      </div>
-      <div class="carr-pts" id="carrPts"></div>
-    </div>
-
-    <div class="caso-g revelar">
-      <img src="img/im-churrasqueira.webp" alt="Sala com vista para o mar do apartamento que entrou no ar em abril de 2026" loading="lazy">
-      <div class="txt">
-        <small>Caso real · imóvel no ar em 18/04/2026</small>
-        <h3>Começou do zero. Poucos meses depois, selo dourado.</h3>
-        <ul>
-          <li>9 avaliações consecutivas com nota máxima</li>
-          <li>Selo Preferido dos Hóspedes Dourado</li>
-          <li>Entre as Top 10 acomodações do Airbnb em avaliação, confiabilidade e experiência</li>
-        </ul>
-        <div class="nums"><div><b>5,0</b><span>nota média</span></div><div><b>9</b><span>avaliações 5 estrelas</span></div><div><b>Top 10</b><span>no Airbnb</span></div></div>
-      </div>
-    </div>
-
-    <div class="passos" data-grupo>
-      <div class="passo revelar"><h3>Conversa</h3><p>Você conta sobre o imóvel pelo WhatsApp e o Bruno avalia o potencial dele na temporada.</p></div>
-      <div class="passo revelar"><h3>Preparação</h3><p>Enxoval, ajustes, fotos e anúncio montados pra entrar no ar bem posicionado.</p></div>
-      <div class="passo revelar"><h3>Operação completa</h3><p>Reservas, hóspedes, limpeza, check-in e vistoria. Você não precisa atender ninguém.</p></div>
-      <div class="passo revelar"><h3>Transparência</h3><p>Gestão com transparência e responsabilidade: você sabe o que acontece com o seu imóvel.</p></div>
-    </div>
-    <div class="avaliar revelar" id="avaliar">
-      <div>
-        <span class="kicker">Avaliação do seu imóvel</span>
-        <h3>Quanto o seu apartamento pode render na temporada?</h3>
-        <p>Preencha em 20 segundos. O WhatsApp abre com a mensagem pronta e o Bruno responde em até 1 hora com a avaliação.</p>
-      </div>
-      <form id="formAval">
-        <label class="full">Prédio ou endereço<input name="predio" required placeholder="Ex.: Ed. Solar, Rua 2000" autocomplete="street-address"></label>
-        <label>Região<select name="regiao"><option>Frente mar</option><option>Quadra mar</option><option>Av. Brasil à 3ª Av.</option><option>3ª à 4ª Avenida</option><option>Outra região</option></select></label>
-        <label>Quartos<select name="quartos"><option>1 quarto</option><option selected>2 quartos</option><option>3 quartos</option><option>4 quartos</option><option>5 ou mais</option></select></label>
-        <label class="full">Seu nome<input name="nome" placeholder="Opcional" autocomplete="name"></label>
-        <button type="submit" class="btn btn-go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg> Pedir avaliação no WhatsApp</button>
-        <div class="obs">Sem compromisso · Corretor CRECI-SC 72771-F</div>
-      </form>
     </div>
   </div>
 </section>
@@ -1062,16 +1084,13 @@ footer.rod .feito img{height:19px;width:auto}
 </section>
 
 <section class="final">
-  <img src="img/x-fogos.webp" alt="" loading="lazy">
+  <img src="img/x-fogos-bc.webp" alt="Balneário Camboriú à noite, com os prédios, a roda-gigante e os fogos sobre o mar" loading="lazy">
   <div class="wrap revelar">
-    <span class="kicker">Balneário Camboriú</span>
-    <h2>Sua próxima estadia frente mar <em>começa com uma mensagem.</em></h2>
-    <p class="lead">Datas, valores ou gestão do seu imóvel: fale direto com o Bruno.</p>
     <div class="acoes">
       <a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener">Chamar no WhatsApp</a>
       <a class="btn btn-ghost" href="https://www.airbnb.com.br/users/show/273835005" target="_blank" rel="noopener">Ver no Airbnb</a>
     </div>
-    <div class="rapido">Responde em até 1 hora</div>
+    <div class="local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Balneário Camboriú e região</div>
   </div>
 </section>
 </main>
