@@ -308,7 +308,7 @@ footer.rod .feito img{height:19px;width:auto}
 .carr-nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--champ);color:var(--champ-ink);font-size:1.2rem;display:grid;place-items:center;transition:background .2s,color .2s}
 .carr-nav button:hover{background:var(--champ);color:var(--navy)}
 .carr-nav button:disabled{opacity:.35;pointer-events:none}
-.trilha{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;margin-right:calc((100vw - min(1180px,100vw - 40px))/-2);padding-right:20px}
+.trilha{display:flex;gap:14px;overflow-x:auto;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;margin-right:calc((100vw - min(1180px,100vw - 40px))/-2);padding-right:20px}
 .trilha::-webkit-scrollbar{display:none}
 .sl{flex:0 0 min(400px,82vw);aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;position:relative;scroll-snap-align:start;container-type:inline-size;background:var(--navy);color:var(--ivory);box-shadow:0 20px 50px -30px rgba(11,26,46,.6)}
 .sl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -1180,6 +1180,28 @@ footer.rod .feito img{height:19px;width:auto}
   const marca = () => { const fim = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4, a = fim ? sls.length - 1 : atual(), _f = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4; [...pts.children].forEach((b, i) => b.setAttribute('aria-current', i === a)); ant.disabled = a <= 0; prox.disabled = fim; };
   ant.addEventListener('click', () => ir(atual() - 1)); prox.addEventListener('click', () => ir(atual() + 1));
   tr.addEventListener('scroll', () => requestAnimationFrame(marca), { passive: true });
+  // arrastar com o dedo: o carrossel acompanha o toque e encaixa no card ao soltar
+  let tx = 0, ty = 0, tl = 0, t0 = 0, eixo = '';
+  tr.addEventListener('touchstart', e => { const t = e.touches[0]; tx = t.clientX; ty = t.clientY; tl = tr.scrollLeft; t0 = Date.now(); eixo = ''; }, { passive: true });
+  tr.addEventListener('touchmove', e => {
+    const t = e.touches[0], dx = t.clientX - tx, dy = t.clientY - ty;
+    if (!eixo && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) eixo = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+    if (eixo !== 'x') return;
+    e.preventDefault();
+    tr.style.scrollSnapType = 'none'; tr.style.scrollBehavior = 'auto';
+    tr.scrollLeft = tl - dx;
+  }, { passive: false });
+  tr.addEventListener('touchend', e => {
+    if (eixo !== 'x') return;
+    const dx = (e.changedTouches[0] || {}).clientX - tx, rapido = Math.abs(dx) / Math.max(1, Date.now() - t0) > .35;
+    const base = Math.round(tl / passo());
+    let alvo = Math.round(tr.scrollLeft / passo());
+    if (alvo === base && (Math.abs(dx) > 40 || rapido)) alvo = base + (dx < 0 ? 1 : -1);
+    tr.style.scrollBehavior = '';
+    ir(alvo);
+    setTimeout(() => { tr.style.scrollSnapType = ''; }, 450);
+    eixo = '';
+  });
   tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); ir(atual() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); ir(atual() - 1); } });
   marca();
 
