@@ -159,6 +159,14 @@ h2 em,h1 em{font-style:italic;color:var(--champ)}
 .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--champ-2)}
 .ico svg{width:22px;height:22px}
 .ico.go{background:var(--go);color:#fff}
+.chk{margin-top:36px;display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:stretch}
+.chk-h{background:var(--navy);color:var(--ivory);border-radius:var(--r-sm);padding:16px 18px;text-align:center;min-width:92px;display:flex;flex-direction:column;justify-content:center}
+.chk-h b{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1;color:var(--champ-2)}
+.chk-h span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#AFBACB;margin-top:6px}
+.chk-t{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:16px 18px}
+.chk-t h3{font-family:var(--sans);font-size:.98rem;font-weight:800;letter-spacing:0}
+.chk-t p{font-size:.88rem;color:var(--muted);margin-top:4px}
+@media (max-width:520px){.chk{grid-template-columns:1fr 1fr}.chk-t{grid-column:span 2}}
 @media (max-width:860px){.exp-grid{grid-template-columns:1fr}.exp-foto .flut{right:12px}}
 @media (max-width:520px){.pilares{grid-template-columns:1fr}}
 
@@ -673,6 +681,11 @@ footer.rod nav{display:flex;gap:20px;flex-wrap:wrap}
           <p>O comentário que mais se repete: o apartamento é ainda melhor pessoalmente.</p>
           <q>Se pelas fotos é demais, ao vivo é mais lindo ainda!</q>
         </div>
+      </div>
+      <div class="chk">
+        <div class="chk-h"><b>16h</b><span>check-in</span></div>
+        <div class="chk-h"><b>10h</b><span>checkout</span></div>
+        <div class="chk-t"><h3>Como funciona o check-in?</h3><p>O Bruno te recebe no imóvel no horário combinado, entrega as chaves e mostra o funcionamento do apartamento. É só avisar com antecedência o horário previsto de chegada.</p></div>
       </div>
     </div>
   </div>
