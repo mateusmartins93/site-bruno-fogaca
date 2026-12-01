@@ -7,32 +7,28 @@
 <meta name="description" content="Apartamentos frente mar em Balneário Camboriú com anfitrião Superhost (4,97 em 151 avaliações) e gestão completa de Airbnb para proprietários. Corretor CRECI-SC 72771-F.">
 <meta property="og:title" content="Bruno Fogaça | Corretor e Gestor em Balneário Camboriú">
 <meta property="og:description" content="4,97 de média em 151 avaliações no Airbnb. Hospedagem frente mar e gestão completa do seu imóvel.">
-<meta property="og:image" content="img/hero-video.webp">
-<meta name="theme-color" content="#0A0A0A">
-<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#0B1A2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-video.webp" media="(min-width:761px)" fetchpriority="high">
-<link rel="preload" as="image" href="img/hero-video-m.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
 <style>
 /*
   Psicologia das cores
-  Paleta da marca Bruno Fogaça (#000000, #D8B76B, #B27831 e degradê dourado)
-  - Preto profundo: autoridade, solidez e sofisticação (confiança).
-  - Dourado e bronze: exclusividade e alto padrão, no degradê da marca.
-  - Marfim: limpeza e respiro, a sensação de "tudo pronto" (praticidade).
-  - Verde vivo: rapidez, reservado ao que é ação imediata (WhatsApp, resposta em 1h).
+  - Azul-marinho profundo: confiança, solidez, seriedade de quem cuida do patrimônio dos outros.
+  - Marfim e areia: limpeza, calma, a sensação de "tudo pronto" (praticidade).
+  - Champanhe: exclusividade e alto padrão, usado com parcimônia pra não virar ostentação.
+  - Verde-mar vivo: rapidez e "pode ir", reservado ao que é ação imediata (WhatsApp, resposta em 1h).
 */
 :root{
-  --navy:#0A0A0A; --navy-2:#141311; --navy-3:#2A251D;
-  --ivory:#F7F3EA; --paper:#FCFAF6; --sand:#EDE5D8; --line:#E2D9C9;
-  --ink:#111111; --muted:#5F5A52; --muted-2:#918A7E;
-  --champ:#D8B76B; --champ-2:#ECD59B; --champ-ink:#8E5F22; --bronze:#B27831;
-  --ouro:linear-gradient(135deg,#B27831 0%,#D8B76B 42%,#F3E2A9 62%,#B27831 100%);
+  --navy:#0B1A2E; --navy-2:#122641; --navy-3:#1B3354;
+  --ivory:#F7F3EC; --paper:#FCFAF6; --sand:#EDE5D8; --line:#E2D9C9;
+  --ink:#0B1A2E; --muted:#5B6576; --muted-2:#8A93A3;
+  --champ:#C29B55; --champ-2:#E2C893; --champ-ink:#8C6A2E;
   --go:#17A673; --go-2:#12865D;
   --r:18px; --r-sm:12px;
-  --shadow:0 24px 60px -28px rgba(10,10,10,.35);
+  --shadow:0 24px 60px -28px rgba(11,26,46,.35);
   --serif:'Instrument Serif',Georgia,serif;
   --sans:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
@@ -46,12 +42,12 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 section{padding:clamp(72px,10vw,128px) 0}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
 h2{font-size:clamp(2.3rem,5.4vw,4rem)}
-h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+h2 em,h1 em{font-style:italic;color:var(--champ)}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--champ-ink);margin-bottom:18px}
 .kicker::before{content:"";width:28px;height:1px;background:currentColor}
 .lead{font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--muted);max-width:60ch}
 .dark{background:var(--navy);color:var(--ivory)}
-.dark .lead{color:#B9B2A3}
+.dark .lead{color:#AFBACB}
 .dark .kicker{color:var(--champ-2)}
 
 /* botões */
@@ -60,8 +56,8 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .btn svg{width:19px;height:19px;flex:none}
 .btn-go{background:var(--go);color:#fff;box-shadow:0 14px 30px -12px rgba(23,166,115,.7)}
 .btn-go:hover{background:var(--go-2)}
-.btn-champ{background:var(--ouro);background-size:160% 100%;color:#0A0A0A;box-shadow:0 14px 30px -14px rgba(216,183,107,.7)}
-.btn-champ:hover{background-position:100% 0}
+.btn-champ{background:var(--champ);color:var(--navy)}
+.btn-champ:hover{background:var(--champ-2)}
 .btn-ghost{border:1px solid rgba(247,243,236,.4);color:var(--ivory)}
 .btn-ghost:hover{background:rgba(247,243,236,.1)}
 .btn-line{border:1px solid var(--line);color:var(--ink);background:#fff}
@@ -69,46 +65,40 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 
 /* topo */
 .topo{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
-.topo.cheio{background:rgba(10,10,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:10px 0;box-shadow:0 10px 30px -20px rgba(0,0,0,.6)}
+.topo.cheio{background:rgba(11,26,46,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:10px 0;box-shadow:0 10px 30px -20px rgba(0,0,0,.6)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.marca{color:var(--ivory);display:flex;align-items:center;gap:12px;line-height:1}
-.marca img{width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,183,107,.55)}
-.marca span{display:flex;flex-direction:column}
+.marca{color:var(--ivory);display:flex;flex-direction:column;line-height:1}
 .marca b{font-family:var(--serif);font-weight:400;font-size:1.65rem;letter-spacing:.01em}
 .marca small{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--champ-2);margin-top:5px}
-.nav{display:flex;align-items:center;gap:28px;color:#DDD6C8;font-size:.9rem;font-weight:600}
+.nav{display:flex;align-items:center;gap:28px;color:#D5DCE6;font-size:.9rem;font-weight:600}
 .nav a:not(.btn):hover{color:#fff}
 .nav .btn{padding:11px 18px;font-size:.88rem}
 @media (max-width:900px){.nav a:not(.btn){display:none}}
-@media (max-width:420px){.nav .btn span{display:none}.nav .btn{padding:11px 13px}.marca small{display:none}.marca b{font-size:1.45rem}}
+@media (max-width:420px){.nav .btn span{display:none}.nav .btn{padding:11px 13px}}
 
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);padding:140px 0 56px;overflow:hidden;background:var(--navy)}
-.hero picture,.hero picture img,.hero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-v{opacity:0;transition:opacity .8s}
-.hero-v.pronto{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.62) 0%,rgba(10,10,10,.15) 35%,rgba(10,10,10,.55) 62%,rgba(10,10,10,.96) 100%)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);padding:140px 0 44px;overflow:hidden;background:var(--navy)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{transform:scale(1.04);animation:respira 18s ease-in-out infinite alternate}
+@keyframes respira{to{transform:scale(1.11)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,26,46,.62) 0%,rgba(11,26,46,.15) 35%,rgba(11,26,46,.55) 62%,rgba(11,26,46,.96) 100%)}
 .hero .wrap{position:relative;z-index:2}
-.selo{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(10,10,10,.55);border:1px solid rgba(236,213,155,.35);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;margin-bottom:26px}
-.selo img{width:38px;height:38px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--champ)}
-.selo b{color:#fff}
-.selo em{font-style:normal;color:var(--champ-2)}
-.hero-selo{position:absolute;right:max(20px,calc((100vw - 1180px)/2));top:50%;transform:translateY(-58%);width:clamp(170px,17vw,230px);border-radius:50%;box-shadow:0 30px 70px -20px rgba(0,0,0,.8),0 0 0 1px rgba(216,183,107,.35);z-index:2}
-@media (max-width:980px){.hero-selo{display:none}}
-.hero h1{font-size:clamp(2.9rem,8.4vw,6.6rem);max-width:13ch}
-.hero p.lead{color:#E6E0D4;margin:24px 0 34px;max-width:52ch}
+.selo{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(11,26,46,.55);border:1px solid rgba(226,200,147,.35);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;margin-bottom:26px}
+.selo i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--champ);color:var(--navy);font-style:normal;font-size:.8rem}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.9rem);max-width:17ch}
+.hero p.lead{color:#D9E0EA;margin:22px 0 26px;max-width:52ch}
 .hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .prova{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(247,243,236,.18)}
 .prova div{padding:22px 18px 0 0}
 .prova div+div{padding-left:22px;border-left:1px solid rgba(247,243,236,.12)}
 .prova b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,2.9rem);line-height:1;color:#fff}
 .prova b small{font-size:.5em;color:var(--champ-2)}
-.prova span{display:block;font-size:.8rem;color:#B9B2A3;margin-top:8px}
+.prova span{display:block;font-size:.8rem;color:#AFBACB;margin-top:8px}
 .prova .rapido b{color:#5FE0AE}
 @media (max-width:760px){.prova{grid-template-columns:1fr 1fr}.prova div:nth-child(3){padding-left:0;border-left:0}.prova div:nth-child(n+3){border-top:1px solid rgba(247,243,236,.12);margin-top:18px}}
 
 /* faixa de avaliações */
-.faixa{background:var(--navy-2);color:#E3DDD1;padding:18px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
+.faixa{background:var(--navy-2);color:#DCE3EC;padding:18px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
 .faixa .trilho{display:flex;gap:48px;width:max-content;animation:rola 70s linear infinite}
 .faixa:hover .trilho{animation-play-state:paused}
 .faixa span{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;font-size:.95rem}
@@ -128,7 +118,7 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .ficha{background:var(--navy);color:var(--ivory);border-radius:var(--r);padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;gap:18px}
 .ficha .tag{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:var(--champ-2);padding:6px 11px;border-radius:999px}
 .ficha h3{font-size:clamp(1.9rem,3vw,2.5rem)}
-.ficha ul{list-style:none;display:grid;gap:10px;color:#CFC8BA;font-size:.95rem}
+.ficha ul{list-style:none;display:grid;gap:10px;color:#C9D2DE;font-size:.95rem}
 .ficha li{display:flex;gap:12px;align-items:flex-start}
 .ficha li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:50%;background:var(--champ)}
 .ficha .rodape{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
@@ -154,8 +144,7 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
 .exp-foto{position:relative}
 .exp-foto img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover}
-.exp-foto .flut{position:absolute;right:-18px;bottom:28px;background:#fff;border-radius:var(--r-sm);padding:16px 18px;box-shadow:var(--shadow);max-width:290px;font-size:.88rem;display:flex;gap:12px;align-items:flex-start}
-.exp-foto .flut img{width:46px;height:46px;border-radius:50%;flex:none;object-fit:cover}
+.exp-foto .flut{position:absolute;right:-18px;bottom:28px;background:#fff;border-radius:var(--r-sm);padding:16px 18px;box-shadow:var(--shadow);max-width:250px;font-size:.88rem}
 .exp-foto .flut b{display:flex;align-items:center;gap:8px;color:var(--go-2);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
 .exp-foto .flut b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--go);box-shadow:0 0 0 4px rgba(23,166,115,.18);animation:pulsa 1.8s infinite}
 @keyframes pulsa{50%{box-shadow:0 0 0 8px rgba(23,166,115,0)}}
@@ -171,32 +160,32 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 
 /* avaliações */
 .aval{background:var(--navy);color:var(--ivory);position:relative;overflow:hidden}
-.aval::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(216,183,107,.16),transparent 62%);right:-300px;top:-380px}
+.aval::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(194,155,85,.16),transparent 62%);right:-300px;top:-380px}
 .aval .wrap{position:relative}
 .placar{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:44px}
 .nota-g{font-family:var(--serif);font-size:clamp(6rem,15vw,11rem);line-height:.8;color:#fff}
 .nota-g small{display:block;font-family:var(--sans);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-2);margin-top:18px}
 .barras{display:grid;gap:9px;max-width:440px}
-.barras div{display:grid;grid-template-columns:52px 1fr 40px;align-items:center;gap:12px;font-size:.84rem;color:#B9B2A3}
+.barras div{display:grid;grid-template-columns:52px 1fr 40px;align-items:center;gap:12px;font-size:.84rem;color:#AFBACB}
 .barras i{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
 .barras i::after{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--champ),var(--champ-2));border-radius:inherit}
 .fatos{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.fatos span{font-size:.8rem;font-weight:600;padding:8px 13px;border-radius:999px;border:1px solid rgba(247,243,236,.16);color:#DDD6C8}
+.fatos span{font-size:.8rem;font-weight:600;padding:8px 13px;border-radius:999px;border:1px solid rgba(247,243,236,.16);color:#D5DCE6}
 .filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-.filtros button{padding:10px 16px;border-radius:999px;border:1px solid rgba(247,243,236,.2);font-size:.86rem;font-weight:700;color:#DDD6C8;transition:all .2s}
+.filtros button{padding:10px 16px;border-radius:999px;border:1px solid rgba(247,243,236,.2);font-size:.86rem;font-weight:700;color:#D5DCE6;transition:all .2s}
 .filtros button:hover{border-color:var(--champ-2);color:#fff}
 .filtros button[aria-pressed="true"]{background:var(--champ-2);border-color:var(--champ-2);color:var(--navy)}
 .mural{columns:3 300px;column-gap:16px}
 .rev{break-inside:avoid;margin-bottom:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:24px}
 .rev[hidden]{display:none}
 .rev .est{color:var(--champ-2);letter-spacing:3px;font-size:.8rem}
-.rev p{margin:12px 0 18px;font-size:.97rem;color:#ECE6DA;line-height:1.65}
-.rev p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,rgba(216,183,107,.38) 0)}
+.rev p{margin:12px 0 18px;font-size:.97rem;color:#E4E9F0;line-height:1.65}
+.rev p strong{color:#fff;font-weight:700;background:linear-gradient(transparent 62%,rgba(194,155,85,.38) 0)}
 .rev footer{display:flex;align-items:center;gap:12px;font-size:.84rem}
 .rev .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--navy-3);color:var(--champ-2);flex:none}
 .rev footer b{display:block;color:#fff}
-.rev footer span{color:#9A9385}
-.rev .trad{display:block;font-size:.72rem;color:#857E72;margin-top:2px}
+.rev footer span{color:#8E9AAD}
+.rev .trad{display:block;font-size:.72rem;color:#7D899C;margin-top:2px}
 .todas{margin-top:30px;display:flex;justify-content:center}
 @media (max-width:640px){.placar{grid-template-columns:1fr}}
 
@@ -205,13 +194,6 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .custos{margin-top:34px;display:grid;gap:10px}
 .custos div{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-radius:var(--r-sm);background:var(--ivory);border:1px solid var(--line);font-weight:600}
 .custos div span{font-size:.8rem;color:#B4472F;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.bruno-prop{position:relative;margin-top:22px;border-radius:var(--r);overflow:hidden;background:#D9D9D7}
-.bruno-prop>img:first-child{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:50% 12%}
-.bruno-prop figcaption{position:absolute;inset:auto 0 0;padding:70px 26px 24px;background:linear-gradient(180deg,transparent,rgba(10,10,10,.92) 55%);color:#fff}
-.bruno-prop q{display:block;font-family:var(--serif);font-size:clamp(1.35rem,2.2vw,1.65rem);line-height:1.2;quotes:"\201C" "\201D";margin-bottom:12px}
-.bruno-prop b{display:block;font-size:.95rem}
-.bruno-prop span{font-size:.8rem;color:var(--champ-2)}
-.bruno-prop .sel{position:absolute;top:16px;right:16px;width:96px;border-radius:50%;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
 .servicos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .serv{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff;transition:border-color .2s,transform .2s}
 .serv:hover{border-color:var(--champ);transform:translateY(-3px)}
@@ -220,9 +202,9 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .caso{margin-top:16px;border-radius:var(--r);background:var(--navy);color:var(--ivory);padding:clamp(26px,3.4vw,38px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
 .caso small{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-2);font-weight:700}
 .caso h3{font-size:clamp(1.7rem,2.6vw,2.2rem);margin:10px 0 14px}
-.caso ul{list-style:none;display:grid;gap:7px;font-size:.92rem;color:#CFC8BA}
+.caso ul{list-style:none;display:grid;gap:7px;font-size:.92rem;color:#C9D2DE}
 .caso li::before{content:"✓  ";color:var(--champ-2);font-weight:800}
-.caso .linha{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.78rem;color:#B9B2A3;text-align:center}
+.caso .linha{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.78rem;color:#AFBACB;text-align:center}
 .caso .linha b{font-family:var(--serif);font-weight:400;font-size:3.4rem;line-height:1;color:#fff}
 .passos{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
 .passo{padding-top:22px;border-top:2px solid var(--line);counter-increment:p;position:relative}
@@ -241,7 +223,7 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 .reel img,.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .reel video{opacity:0;transition:opacity .3s}
 .reel.toca video{opacity:1}
-.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,10,10,.85))}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,26,46,.85))}
 .reel span{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;color:#fff;font-weight:700;font-size:.86rem;line-height:1.3}
 .reel .play{position:absolute;top:12px;right:12px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;color:var(--navy)}
 .reel .play svg{width:14px;height:14px;margin-left:2px}
@@ -254,9 +236,7 @@ h2 em,h1 em{font-style:italic;background:var(--ouro);-webkit-background-clip:tex
 /* sobre */
 .sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,84px);align-items:center}
 .retrato{position:relative}
-.retrato>img:first-child{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:var(--r)}
-.retrato .sel{position:absolute;top:-28px;right:-28px;width:150px;border-radius:50%;box-shadow:0 20px 44px -16px rgba(0,0,0,.45)}
-@media (max-width:860px){.retrato .sel{right:12px;top:-22px;width:118px}}
+.retrato img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r);filter:saturate(.92)}
 .retrato .creci{position:absolute;left:18px;bottom:18px;background:var(--navy);color:var(--ivory);border-radius:var(--r-sm);padding:12px 16px;font-size:.8rem;line-height:1.35}
 .retrato .creci b{display:block;color:var(--champ-2);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
 .frentes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
@@ -282,29 +262,126 @@ details p{margin-top:12px;color:var(--muted);max-width:62ch}
 
 /* final */
 .final{position:relative;color:var(--ivory);text-align:center;overflow:hidden;background:var(--navy)}
-.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
-.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,10,10,.45),rgba(10,10,10,.92) 75%)}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.final::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,26,46,.45),rgba(11,26,46,.92) 75%)}
 .final .wrap{position:relative;z-index:2}
-.final-logo{width:140px;height:140px;border-radius:50%;margin:0 auto 26px;box-shadow:0 0 0 1px rgba(216,183,107,.4),0 24px 60px -20px rgba(216,183,107,.35)}
 .final h2{font-size:clamp(2.6rem,6.6vw,5.2rem);max-width:15ch;margin:0 auto}
-.final .lead{margin:22px auto 34px;color:#DED8CC}
+.final .lead{margin:22px auto 34px;color:#D3DBE6}
 .final .acoes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .final .rapido{margin-top:22px;font-size:.86rem;color:#9FE7C8;display:inline-flex;align-items:center;gap:8px}
-.final .rapido img{width:26px;height:26px;border-radius:50%}
 .final .rapido::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--go);animation:pulsa 1.8s infinite}
 
-footer.rod{background:#050505;color:#9A9385;padding:40px 0;font-size:.84rem}
+footer.rod{background:#07111F;color:#8E9AAD;padding:40px 0;font-size:.84rem}
 footer.rod .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 footer.rod a:hover{color:#fff}
 footer.rod nav{display:flex;gap:20px;flex-wrap:wrap}
-footer.rod .assina{display:flex;align-items:center;gap:14px}
-footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 
 /* whatsapp flutuante */
 .zap{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--go);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(23,166,115,.8);transition:transform .2s,opacity .3s;opacity:0;pointer-events:none}
 .zap.vis{opacity:1;pointer-events:auto}
 .zap:hover{transform:scale(1.07)}
 .zap svg{width:28px;height:28px}
+
+/* seletor de público no topo */
+.publico{display:grid;grid-template-columns:1fr 1.15fr;gap:12px;max-width:820px}
+.pub{display:flex;gap:16px;align-items:center;padding:20px 22px;border-radius:var(--r);border:1px solid rgba(247,243,236,.28);background:rgba(11,26,46,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .2s,background .2s,border-color .2s}
+.pub:hover{transform:translateY(-3px);border-color:var(--champ-2)}
+.pub .em{font-size:1.9rem;line-height:1;flex:none}
+.pub b{display:block;font-size:1.05rem;line-height:1.25}
+.pub small{display:block;font-size:.84rem;color:#C9D2DE;margin-top:4px;line-height:1.4}
+.pub .seta{margin-left:auto;font-size:1.3rem;flex:none;transition:transform .2s}
+.pub:hover .seta{transform:translateX(4px)}
+.pub.prin{background:var(--champ);border-color:var(--champ);color:var(--navy)}
+.pub.prin small{color:#3A3222}
+.pub.prin:hover{background:var(--champ-2)}
+.corret{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:.86rem;color:#C9D2DE}
+.corret a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;border:1px solid rgba(247,243,236,.26);font-weight:700;color:var(--ivory);transition:background .2s}
+.corret a:hover{background:rgba(247,243,236,.12)}
+.corret a svg{width:15px;height:15px;color:#5FE0AE}
+@media (max-width:760px){.publico{grid-template-columns:1fr}.pub{padding:16px 18px}}
+.provab{background:var(--navy);color:var(--ivory);padding:6px 0 34px}
+.provab .prova{margin-top:0}
+
+/* filtros de hospedagem */
+.regioes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px}
+.regioes button{text-align:left;padding:14px 16px;border-radius:var(--r-sm);border:1px solid var(--line);background:#fff;transition:all .2s}
+.regioes button b{display:block;font-size:.95rem}
+.regioes button span{font-size:.78rem;color:var(--muted)}
+.regioes button:hover{border-color:var(--champ)}
+.regioes button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.regioes button[aria-pressed="true"] span{color:var(--champ-2)}
+.tamanhos{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:30px;font-size:.86rem;color:var(--muted)}
+.tamanhos button{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.84rem;color:var(--ink)}
+.tamanhos button[aria-pressed="true"]{background:var(--champ-2);border-color:var(--champ-2)}
+.vazio{display:none;border:1px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--muted);margin-bottom:16px}
+.vazio.on{display:block}
+.vazio a{color:var(--go-2);font-weight:800;text-decoration:underline}
+[data-regiao][hidden]{display:none!important}
+@media (max-width:900px){.regioes{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.regioes{grid-template-columns:1fr 1fr}.regioes button:first-child{grid-column:span 2}}
+
+/* proprietários: caso, cobrança e formulário */
+.prom{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15;margin-top:16px;color:var(--champ-ink)}
+.caso-g{display:grid;grid-template-columns:1.05fr 1fr;border-radius:var(--r);overflow:hidden;background:var(--navy);color:var(--ivory);margin:44px 0 16px}
+.caso-g>img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.caso-g .txt{padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.caso-g small{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-2);font-weight:700}
+.caso-g h3{font-size:clamp(1.9rem,3.2vw,2.7rem)}
+.caso-g ul{list-style:none;display:grid;gap:8px;font-size:.95rem;color:#C9D2DE}
+.caso-g li::before{content:"✓  ";color:var(--champ-2);font-weight:800}
+.caso-g .nums{display:flex;gap:28px;margin-top:6px;padding-top:18px;border-top:1px solid rgba(247,243,236,.14)}
+.caso-g .nums b{display:block;font-family:var(--serif);font-weight:400;font-size:2.8rem;line-height:1;color:#fff}
+.caso-g .nums span{font-size:.78rem;color:#AFBACB}
+@media (max-width:860px){.caso-g{grid-template-columns:1fr}.caso-g>img{min-height:0;aspect-ratio:16/10}}
+.cobra{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:24px 26px;border-radius:var(--r);background:var(--ivory);border:1px solid var(--champ-2)}
+.cobra .pct{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--champ);color:var(--navy);font-family:var(--serif);font-size:2rem}
+.cobra h3{font-family:var(--sans);font-size:1.05rem;font-weight:800;letter-spacing:0}
+.cobra p{font-size:.92rem;color:var(--muted);margin-top:4px}
+.avaliar{margin-top:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(26px,4vw,48px);border-radius:var(--r);background:var(--navy);color:var(--ivory);scroll-margin-top:90px}
+.avaliar h3{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+.avaliar p{color:#AFBACB;margin-top:12px;font-size:.95rem}
+.avaliar form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.avaliar label{display:grid;gap:6px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--champ-2)}
+.avaliar label.full{grid-column:span 2}
+.avaliar input,.avaliar select{font:inherit;font-size:1rem;text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink);background:#fff;border:0;border-radius:var(--r-sm);padding:14px 14px;width:100%}
+.avaliar button{grid-column:span 2;margin-top:4px}
+.avaliar .obs{grid-column:span 2;font-size:.8rem;color:#8E9AAD;text-align:center}
+@media (max-width:860px){.avaliar{grid-template-columns:1fr}}
+@media (max-width:480px){.avaliar form{grid-template-columns:1fr}.avaliar label.full,.avaliar button,.avaliar .obs{grid-column:auto}}
+
+/* avaliações: mostrar 6 */
+.rev.extra{display:none}
+
+/* comprar, vender e alugar */
+.corretagem{background:var(--ivory)}
+.cor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cor{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;gap:12px;transition:transform .25s,box-shadow .25s}
+.cor:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.cor h3{font-size:2rem}
+.cor p{color:var(--muted);font-size:.94rem}
+.cor ul{list-style:none;display:grid;gap:6px;font-size:.9rem}
+.cor li::before{content:"✓  ";color:var(--champ);font-weight:800}
+.cor .btn{margin-top:auto;align-self:flex-start}
+.selo-creci{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:.88rem;color:var(--muted);text-align:center}
+.selo-creci b{color:var(--ink)}
+@media (max-width:900px){.cor-grid{grid-template-columns:1fr}}
+
+/* faq em abas */
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.abas button{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.88rem}
+.abas button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.painel[hidden]{display:none}
+
+/* barra fixa no celular */
+.barra{display:none}
+@media (max-width:760px){
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,26,46,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(110%);transition:transform .3s}
+  .barra.vis{transform:none}
+  .barra .btn{flex:1;padding:14px 16px}
+  .barra .btn-go{flex:none;width:52px;padding:0}
+  .zap{display:none}
+  footer.rod{padding-bottom:110px}
+}
 
 /* revelar (só some com JS ativo) */
 .js .revelar{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -317,11 +394,12 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 
 <header class="topo" id="topo">
   <div class="wrap">
-    <a href="#inicio" class="marca" aria-label="Bruno Fogaça, início"><img src="img/monograma.webp" alt="" width="48" height="48"><span><b>Bruno Fogaça</b><small>Corretor de Imóveis · CRECI-SC 72771-F</small></span></a>
+    <a href="#inicio" class="marca" aria-label="Bruno Fogaça, início"><b>Bruno Fogaça</b><small>Corretor &amp; Gestor · BC</small></a>
     <nav class="nav" aria-label="Principal">
       <a href="#hospedagens">Hospedagens</a>
       <a href="#avaliacoes">Avaliações</a>
       <a href="#proprietarios">Para proprietários</a>
+      <a href="#comprar">Comprar e alugar</a>
       <a href="#sobre">Sobre</a>
       <a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg><span>Falar agora</span></a>
     </nav>
@@ -331,27 +409,33 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 <main>
 <section class="hero" id="inicio">
   <picture>
-    <source media="(max-width:760px)" srcset="img/hero-video-m.webp">
-    <img src="img/hero-video.webp" alt="Apartamento frente mar em Balneário Camboriú, com a sacada de vidro aberta para a praia" fetchpriority="high">
+    <source media="(max-width:760px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="Sala de estar de apartamento frente mar em Balneário Camboriú, com vista para a praia" fetchpriority="high">
   </picture>
-  <video class="hero-v" id="heroV" muted loop playsinline preload="none" aria-hidden="true"></video>
-  <img class="hero-selo" src="img/logo-preto.webp" alt="Selo Bruno Fogaça, Corretor de Imóveis CRECI-SC 72771-F" width="230" height="230">
   <div class="wrap">
-    <div class="selo"><img src="img/bruno-rosto.webp" alt="Bruno Fogaça"><span><b>Bruno Fogaça</b> · Superhost Airbnb · <em>★ 4,97</em> em 151 avaliações</span></div>
-    <h1>Balneário Camboriú de frente para o mar, <em>sem preocupação.</em></h1>
-    <p class="lead">Apartamentos de alto padrão com recepção pessoal e resposta em até 1 hora. E, pra quem tem imóvel na cidade, gestão completa no Airbnb do anúncio à vistoria.</p>
-    <div class="acoes">
-      <a class="btn btn-champ" href="#hospedagens">Quero me hospedar</a>
-      <a class="btn btn-ghost" href="#proprietarios">Tenho um imóvel em BC</a>
+    <div class="selo"><i>★</i> Superhost no Airbnb · 4,97 em 151 avaliações</div>
+    <h1>Frente mar em Balneário Camboriú, <em>com anfitrião Superhost.</em></h1>
+    <p class="lead">Se hospede em apartamentos de alto padrão ou coloque o seu imóvel pra render na temporada. O que você procura?</p>
+    <div class="publico">
+      <a class="pub" href="#hospedagens"><span class="em" aria-hidden="true">🏖️</span><span><b>Quero me hospedar</b><small>10 apartamentos, quase todos frente mar</small></span><span class="seta" aria-hidden="true">→</span></a>
+      <a class="pub prin" href="#proprietarios"><span class="em" aria-hidden="true">🔑</span><span><b>Tenho um imóvel em BC para temporada</b><small>Gestão completa no Airbnb, você não atende nenhum hóspede</small></span><span class="seta" aria-hidden="true">→</span></a>
     </div>
-    <div class="prova">
-      <div><b>4,97<small> /5</small></b><span>média no Airbnb</span></div>
-      <div><b>151</b><span>avaliações de hóspedes</span></div>
-      <div class="rapido"><b>1h</b><span>tempo de resposta · 100% respondidas</span></div>
-      <div><b>10</b><span>imóveis sob gestão</span></div>
+    <div class="corret"><span>Corretor CRECI-SC 72771-F:</span>
+      <a href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20comprar%20um%20im%C3%B3vel.%20Procuro%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Comprar</a>
+      <a href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20vender%20um%20im%C3%B3vel.%20%C3%89%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Vender</a>
+      <a href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20uma%20loca%C3%A7%C3%A3o%20anual%20de%20um%20im%C3%B3vel.%20Procuro%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Locação anual</a>
     </div>
   </div>
 </section>
+
+<div class="provab">
+  <div class="wrap prova">
+    <div><b>4,97<small> /5</small></b><span>média no Airbnb</span></div>
+    <div><b>151</b><span>avaliações de hóspedes</span></div>
+    <div class="rapido"><b>1h</b><span>tempo de resposta · 100% respondidas</span></div>
+    <div><b>10</b><span>imóveis sob gestão</span></div>
+  </div>
+</div>
 
 <div class="faixa" aria-label="Trechos de avaliações">
   <div class="trilho">
@@ -381,7 +465,22 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
       <p class="lead">Dez apartamentos no Centro e na Barra Norte, quase todos de frente para o mar. Reserva segura pelo Airbnb e o Bruno te recebe pessoalmente no check-in.</p>
     </div>
 
-    <div class="destaque revelar">
+    <div class="regioes revelar" role="group" aria-label="Filtrar por região">
+      <button type="button" aria-pressed="true" data-r="todas"><b>Todas as regiões</b><span>ver tudo</span></button>
+      <button type="button" aria-pressed="false" data-r="frente"><b>Frente mar</b><span>na Av. Atlântica</span></button>
+      <button type="button" aria-pressed="false" data-r="quadra"><b>Quadra mar</b><span>a uma quadra da praia</span></button>
+      <button type="button" aria-pressed="false" data-r="brasil"><b>Av. Brasil à 3ª Av.</b><span>centro, perto de tudo</span></button>
+      <button type="button" aria-pressed="false" data-r="terceira"><b>3ª à 4ª Avenida</b><span>região mais tranquila</span></button>
+    </div>
+    <div class="tamanhos revelar" role="group" aria-label="Filtrar por número de hóspedes"><span>Hóspedes:</span>
+      <button type="button" aria-pressed="true" data-g="0">Qualquer</button>
+      <button type="button" aria-pressed="false" data-g="6">Casal e família (até 6)</button>
+      <button type="button" aria-pressed="false" data-g="8">7 a 9</button>
+      <button type="button" aria-pressed="false" data-g="10">Grupos (10+)</button>
+    </div>
+    <div class="vazio" id="vazio">Nenhum apartamento com esse filtro agora. <a href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Procuro%20hospedagem%20em%20Balne%C3%A1rio%20Cambori%C3%BA.%20Regi%C3%A3o%20e%20n%C2%BA%20de%20pessoas%3A%20" target="_blank" rel="noopener">Fale com o Bruno</a> que ele indica uma opção.</div>
+
+    <div class="destaque revelar" data-regiao="quadra" data-hosp="6">
       <div class="galeria">
         <figure><img src="img/d-sala.webp" alt="Sala ampla com TV de 75 polegadas e vista parcial para o mar" loading="lazy"></figure>
         <figure><img src="img/d-banheira.webp" alt="Suíte com banheira de imersão" loading="lazy"></figure>
@@ -407,35 +506,35 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
     </div>
 
     <div class="grade" data-grupo>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1560249664342975621" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="9" href="https://www.airbnb.com.br/rooms/1560249664342975621" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-alto-padrao.webp" alt="Sala frente mar com poltronas e vista da praia" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Frente Mar · Alto Padrão · 4 Suítes · 3 Vagas</h3><p>9 hóspedes · 4,5 banheiros</p><div class="nota"><b>5,0</b><span>43 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1556686255150769720" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="9" href="https://www.airbnb.com.br/rooms/1556686255150769720" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-alto-luxo.webp" alt="Living frente mar com iluminação indireta" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Frente Mar · Alto Luxo · 4 Suítes · 3 Vagas</h3><p>9 hóspedes · 4,5 banheiros</p><div class="nota"><b>5,0</b><span>40 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1663246048443619080" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="9" href="https://www.airbnb.com.br/rooms/1663246048443619080" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-premium.webp" alt="Sala clara com vista para o mar" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Frente Mar · Premium · 4 Suítes · 3 Vagas</h3><p>9 hóspedes · 4,5 banheiros</p><div class="nota"><b>5,0</b><span>23 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1567046386529343794" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="12" href="https://www.airbnb.com.br/rooms/1567046386529343794" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-5-quartos.webp" alt="Sala ampla com mesa de jantar e vista para o mar" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Frente Mar · 5 Quartos · Climatizado · 2 Vagas</h3><p>12 hóspedes · ideal pra grupos</p><div class="nota"><b>5,0</b><span>17 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1720627109198024885" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="brasil" data-hosp="8" href="https://www.airbnb.com.br/rooms/1720627109198024885" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-churrasqueira.webp" alt="Sala de jantar com vista para o mar" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Vista Mar · 3 Quartos · Churrasqueira · 1 Vaga</h3><p>8 hóspedes · 2 banheiros</p><div class="nota"><b>5,0</b><span>9 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1579823894599806403" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="5" href="https://www.airbnb.com.br/rooms/1579823894599806403" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-aconchegante.webp" alt="Sacada com rede e vista para a Praia Central" loading="lazy"><span class="pref">Preferido dos hóspedes</span></div>
         <div class="info"><h3>Frente Mar · Aconchegante · 2 Quartos · 1 Vaga</h3><p>5 hóspedes · 1 banheiro</p><div class="nota"><b>4,79</b><span>14 avaliações</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1802932282900299223" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="frente" data-hosp="10" href="https://www.airbnb.com.br/rooms/1802932282900299223" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-barra-norte.webp" alt="Sacada frente mar na Barra Norte" loading="lazy"><span class="pref novo">Novo</span></div>
         <div class="info"><h3>Frente Mar · Barra Norte · 3 Quartos · 2 Vagas</h3><p>10 hóspedes · 2,5 banheiros</p><div class="nota"><b>Novo</b><span>sem avaliações ainda</span></div></div>
       </a>
-      <a class="card revelar" href="https://www.airbnb.com.br/rooms/1822001093861648467" target="_blank" rel="noopener">
+      <a class="card revelar" data-regiao="terceira" data-hosp="6" href="https://www.airbnb.com.br/rooms/1822001093861648467" target="_blank" rel="noopener">
         <div class="foto"><img src="img/im-familia.webp" alt="Sala de estar com sofá e iluminação aconchegante" loading="lazy"><span class="pref novo">Novo</span></div>
         <div class="info"><h3>Conforto &amp; Família · 3 Quartos · Perto da praia</h3><p>6 hóspedes · 2,5 banheiros</p><div class="nota"><b>Novo</b><span>sem avaliações ainda</span></div></div>
       </a>
@@ -449,7 +548,7 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
   <div class="wrap exp-grid">
     <div class="exp-foto revelar" data-revelar="esquerda">
       <img src="img/x-sacada.webp" alt="Sacada frente mar com vista da orla e da roda-gigante" loading="lazy">
-      <div class="flut"><img src="img/bruno-rosto.webp" alt=""><div><b>Bruno · online agora</b>Taxa de resposta de 100%, em até 1 hora. Pelo Airbnb ou pelo WhatsApp.</div></div>
+      <div class="flut"><b>Online agora</b>Taxa de resposta de 100%, em até 1 hora. Pelo Airbnb ou pelo WhatsApp.</div>
     </div>
     <div class="revelar">
       <span class="kicker">Como é se hospedar</span>
@@ -480,6 +579,75 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
           <q>Se pelas fotos é demais, ao vivo é mais lindo ainda!</q>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPRIETÁRIOS -->
+<section id="proprietarios">
+  <div class="wrap">
+    <div class="prop-grid">
+      <div class="revelar">
+        <span class="kicker">Para proprietários · locação de curta duração</span>
+        <h2>Seu imóvel parado <em>te cobra todo mês.</em></h2>
+        <p class="prom">Transforme seu apartamento em renda, sem atender nenhum hóspede.</p>
+        <p class="lead" style="margin-top:16px">Condomínio, água, luz e internet continuam chegando com o apartamento vazio. E a maresia, o mofo e a poeira vão desgastando o que você conquistou. O Bruno cuida de tudo no Airbnb, com transparência, pra ele trabalhar por você.</p>
+        <div class="custos" aria-label="Custos de um imóvel parado">
+          <div>Condomínio<span>todo mês</span></div>
+          <div>Água, luz e internet<span>todo mês</span></div>
+          <div>Maresia, mofo e poeira<span>todo dia</span></div>
+        </div>
+      </div>
+      <div class="revelar">
+        <div class="servicos">
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Precificação inteligente</h3><p>Valores ajustados por demanda, eventos e temporada, buscando a melhor rentabilidade.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>Anúncio e fotos</h3><p>Anúncio completo, fotos profissionais e título pensado pro algoritmo do Airbnb.</p></div>
+          <div class="serv"><div class="ico go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Atendimento 24/7</h3><p>Mensagens com hóspedes e qualquer imprevisto, com suporte humano a qualquer hora.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Check-in, check-out e vistoria</h3><p>Recepção presencial do hóspede e vistoria a cada saída.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Enxoval linha hotelaria</h3><p>Cama e banho no padrão que os hóspedes elogiam nas avaliações.</p></div>
+          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Manutenção periódica</h3><p>Prestadores de confiança e o imóvel conservado entre uma reserva e outra.</p></div>
+        </div>
+        <div class="cobra">
+          <div class="pct" aria-hidden="true">%</div>
+          <div><h3>Você só paga uma porcentagem sobre o que o imóvel render.</h3><p>Sem mensalidade e sem custo fixo de gestão. Se o imóvel não fatura, você não paga a gestão.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="caso-g revelar">
+      <img src="img/im-churrasqueira.webp" alt="Sala com vista para o mar do apartamento que entrou no ar em abril de 2026" loading="lazy">
+      <div class="txt">
+        <small>Caso real · imóvel no ar em 18/04/2026</small>
+        <h3>Começou do zero. Poucos meses depois, selo dourado.</h3>
+        <ul>
+          <li>9 avaliações consecutivas com nota máxima</li>
+          <li>Selo Preferido dos Hóspedes Dourado</li>
+          <li>Entre as Top 10 acomodações do Airbnb em avaliação, confiabilidade e experiência</li>
+        </ul>
+        <div class="nums"><div><b>5,0</b><span>nota média</span></div><div><b>9</b><span>avaliações 5 estrelas</span></div><div><b>Top 10</b><span>no Airbnb</span></div></div>
+      </div>
+    </div>
+
+    <div class="passos" data-grupo>
+      <div class="passo revelar"><h3>Conversa</h3><p>Você conta sobre o imóvel pelo WhatsApp e o Bruno avalia o potencial dele na temporada.</p></div>
+      <div class="passo revelar"><h3>Preparação</h3><p>Enxoval, ajustes, fotos e anúncio montados pra entrar no ar bem posicionado.</p></div>
+      <div class="passo revelar"><h3>Operação completa</h3><p>Reservas, hóspedes, limpeza, check-in e vistoria. Você não precisa atender ninguém.</p></div>
+      <div class="passo revelar"><h3>Transparência</h3><p>Gestão com transparência e responsabilidade: você sabe o que acontece com o seu imóvel.</p></div>
+    </div>
+    <div class="avaliar revelar" id="avaliar">
+      <div>
+        <span class="kicker">Avaliação do seu imóvel</span>
+        <h3>Quanto o seu apartamento pode render na temporada?</h3>
+        <p>Preencha em 20 segundos. O WhatsApp abre com a mensagem pronta e o Bruno responde em até 1 hora com a avaliação.</p>
+      </div>
+      <form id="formAval">
+        <label class="full">Prédio ou endereço<input name="predio" required placeholder="Ex.: Ed. Solar, Rua 2000" autocomplete="street-address"></label>
+        <label>Região<select name="regiao"><option>Frente mar</option><option>Quadra mar</option><option>Av. Brasil à 3ª Av.</option><option>3ª à 4ª Avenida</option><option>Outra região</option></select></label>
+        <label>Quartos<select name="quartos"><option>1 quarto</option><option selected>2 quartos</option><option>3 quartos</option><option>4 quartos</option><option>5 ou mais</option></select></label>
+        <label class="full">Seu nome<input name="nome" placeholder="Opcional" autocomplete="name"></label>
+        <button type="submit" class="btn btn-go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg> Pedir avaliação no WhatsApp</button>
+        <div class="obs">Sem compromisso · Corretor CRECI-SC 72771-F</div>
+      </form>
     </div>
   </div>
 </section>
@@ -604,63 +772,7 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
         <footer><span class="av">Y</span><div><b>Yongjian Chen</b><span>São Paulo · dez. 2025</span></div></footer>
       </article>
     </div>
-    <div class="todas revelar"><a class="btn btn-ghost" href="https://www.airbnb.com.br/users/show/273835005" target="_blank" rel="noopener">Ler as 151 avaliações no Airbnb</a></div>
-  </div>
-</section>
-
-<!-- PROPRIETÁRIOS -->
-<section id="proprietarios">
-  <div class="wrap">
-    <div class="prop-grid">
-      <div class="revelar">
-        <span class="kicker">Para proprietários</span>
-        <h2>Seu imóvel parado <em>te cobra todo mês.</em></h2>
-        <p class="lead" style="margin-top:20px">Condomínio, água, luz e internet continuam chegando com o apartamento vazio. E a maresia, o mofo e a poeira vão desgastando o que você conquistou. O Bruno cuida de tudo no Airbnb, com transparência, pra ele trabalhar por você.</p>
-        <div class="custos" aria-label="Custos de um imóvel parado">
-          <div>Condomínio<span>todo mês</span></div>
-          <div>Água, luz e internet<span>todo mês</span></div>
-          <div>Maresia, mofo e poeira<span>todo dia</span></div>
-        </div>
-        <figure class="bruno-prop">
-          <img src="img/bruno-cruzado.webp" alt="Bruno Fogaça, corretor e gestor de imóveis" loading="lazy">
-          <img class="sel" src="img/logo-dourado.webp" alt="" loading="lazy">
-          <figcaption><q>Eu cuido de tudo no Airbnb, com transparência e responsabilidade.</q><b>Bruno Fogaça</b><span>Corretor de imóveis e Superhost Airbnb</span></figcaption>
-        </figure>
-      </div>
-      <div class="revelar">
-        <div class="servicos">
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Precificação inteligente</h3><p>Valores ajustados por demanda, eventos e temporada, buscando a melhor rentabilidade.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/></svg></div><h3>Anúncio e fotos</h3><p>Anúncio completo, fotos profissionais e título pensado pro algoritmo do Airbnb.</p></div>
-          <div class="serv"><div class="ico go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Atendimento 24/7</h3><p>Mensagens com hóspedes e qualquer imprevisto, com suporte humano a qualquer hora.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Check-in, check-out e vistoria</h3><p>Recepção presencial do hóspede e vistoria a cada saída.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><h3>Enxoval linha hotelaria</h3><p>Cama e banho no padrão que os hóspedes elogiam nas avaliações.</p></div>
-          <div class="serv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Manutenção periódica</h3><p>Prestadores de confiança e o imóvel conservado entre uma reserva e outra.</p></div>
-        </div>
-        <div class="caso">
-          <div>
-            <small>Caso real · imóvel no ar em 18/04/2026</small>
-            <h3>Sem histórico. Poucos meses depois:</h3>
-            <ul>
-              <li>9 avaliações consecutivas com nota máxima</li>
-              <li>Selo Preferido dos Hóspedes Dourado</li>
-              <li>Entre as Top 10 acomodações do Airbnb em avaliação, confiabilidade e experiência</li>
-            </ul>
-          </div>
-          <div class="linha"><b>5,0</b>nota média<br>do imóvel</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="passos" data-grupo>
-      <div class="passo revelar"><h3>Conversa</h3><p>Você conta sobre o imóvel pelo WhatsApp e o Bruno avalia o potencial dele na temporada.</p></div>
-      <div class="passo revelar"><h3>Preparação</h3><p>Enxoval, ajustes, fotos e anúncio montados pra entrar no ar bem posicionado.</p></div>
-      <div class="passo revelar"><h3>Operação completa</h3><p>Reservas, hóspedes, limpeza, check-in e vistoria. Você não precisa atender ninguém.</p></div>
-      <div class="passo revelar"><h3>Transparência</h3><p>Gestão com transparência e responsabilidade: você sabe o que acontece com o seu imóvel.</p></div>
-    </div>
-    <div class="cta-prop revelar">
-      <a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Tenho%20um%20im%C3%B3vel%20em%20Balne%C3%A1rio%20Cambori%C3%BA%20e%20quero%20saber%20sobre%20a%20gest%C3%A3o%20no%20Airbnb." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Quero uma avaliação do meu imóvel</a>
-      <small>Sem compromisso. Resposta em até 1 hora.</small>
-    </div>
+    <div class="todas revelar" style="gap:12px;flex-wrap:wrap"><button type="button" class="btn btn-champ" id="maisRev">Ver mais avaliações</button><a class="btn btn-ghost" href="https://www.airbnb.com.br/users/show/273835005" target="_blank" rel="noopener">Ler as 151 no Airbnb</a></div>
   </div>
 </section>
 
@@ -684,12 +796,30 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
   </div>
 </section>
 
+<!-- COMPRAR, VENDER E ALUGAR -->
+<section class="corretagem" id="comprar">
+  <div class="wrap">
+    <div class="cab revelar">
+      <div>
+        <span class="kicker">Corretor de imóveis</span>
+        <h2>Comprar, vender ou alugar por ano <em>com quem conhece BC.</em></h2>
+      </div>
+      <p class="lead">Além da temporada, o Bruno atua como corretor em Balneário Camboriú e região. Conta o que você procura e ele responde com opções.</p>
+    </div>
+    <div class="cor-grid" data-grupo>
+      <div class="cor revelar"><h3>Comprar</h3><p>Pra morar ou pra investir na temporada, com a leitura de quem já opera 10 imóveis no Airbnb.</p><ul><li>Indicação de imóveis pelo seu perfil</li><li>Visão de rentabilidade na temporada</li><li>Acompanhamento até a escritura</li></ul><a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20comprar%20um%20im%C3%B3vel.%20Procuro%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Quero comprar</a></div>
+      <div class="cor revelar"><h3>Vender</h3><p>Avaliação do imóvel, divulgação e atendimento dos interessados, do anúncio ao fechamento.</p><ul><li>Avaliação de preço de mercado</li><li>Fotos e divulgação</li><li>Negociação e documentação</li></ul><a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20vender%20um%20im%C3%B3vel.%20%C3%89%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Quero vender</a></div>
+      <div class="cor revelar"><h3>Locação anual</h3><p>Pra quem procura onde morar em BC e pra quem quer alugar o imóvel por contrato anual.</p><ul><li>Imóveis em BC e região</li><li>Contrato e vistoria</li><li>Atendimento rápido pelo WhatsApp</li></ul><a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Quero%20uma%20loca%C3%A7%C3%A3o%20anual%20de%20um%20im%C3%B3vel.%20Procuro%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>Quero locação anual</a></div>
+    </div>
+    <p class="selo-creci revelar">Bruno Fogaça · <b>Corretor de Imóveis CRECI-SC 72771-F</b></p>
+  </div>
+</section>
+
 <!-- SOBRE -->
 <section id="sobre">
   <div class="wrap sobre-grid">
     <div class="retrato revelar" data-revelar="esquerda">
-      <img src="img/bruno-banco.webp" alt="Bruno Fogaça sentado, sorrindo" loading="lazy">
-      <img class="sel" src="img/logo-dourado.webp" alt="Selo Bruno Fogaça, CRECI-SC 72771-F" loading="lazy">
+      <img src="img/bruno.webp" alt="Retrato de Bruno Fogaça" loading="lazy">
       <div class="creci"><b>Corretor de imóveis</b>CRECI-SC 72771-F</div>
     </div>
     <div class="revelar">
@@ -715,12 +845,30 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
       <p class="lead" style="margin-top:18px">Não achou sua resposta? Chama no WhatsApp, a resposta vem rápido.</p>
     </div>
     <div class="revelar">
+      <div class="abas" role="tablist" aria-label="Escolha o assunto">
+        <button type="button" role="tab" aria-selected="true" data-aba="hosp">Hóspedes</button>
+        <button type="button" role="tab" aria-selected="false" data-aba="prop">Proprietários</button>
+        <button type="button" role="tab" aria-selected="false" data-aba="corr">Compra e locação</button>
+      </div>
+      <div class="painel" data-painel="hosp" role="tabpanel">
       <details><summary>A reserva é segura?</summary><p>Sim. As reservas são feitas pelo Airbnb, com pagamento protegido pela plataforma e todas as regras e políticas de cancelamento do anúncio.</p></details>
       <details><summary>Como funciona o check-in?</summary><p>O Bruno te recebe no imóvel no horário combinado, entrega as chaves e mostra o funcionamento do apartamento. É só avisar com antecedência o horário previsto de chegada. Check-in a partir das 16h e checkout até as 10h.</p></details>
       <details><summary>Tem vaga de garagem?</summary><p>A maioria dos apartamentos tem de 1 a 3 vagas. Cada anúncio informa a quantidade.</p></details>
       <details><summary>Os apartamentos recebem crianças e bebês?</summary><p>Sim. Vários hóspedes destacam berço, cadeirinha de alimentação e lava e seca, que ajudam muito quem viaja com bebê. Confirme no anúncio ou pergunte pelo WhatsApp.</p></details>
-      <details><summary>Tenho um imóvel em BC. Quanto custa a gestão?</summary><p>Depende do imóvel e do que ele precisa pra entrar no ar. Chama no WhatsApp com o endereço e o tamanho do apartamento que o Bruno faz uma avaliação sem compromisso.</p></details>
-      <details><summary>Vocês também trabalham com venda e locação anual?</summary><p>Sim. Além da curta temporada, o Bruno atua como corretor (CRECI-SC 72771-F) em venda e locação anual em Balneário Camboriú e região.</p></details>
+      </div>
+      <div class="painel" data-painel="prop" role="tabpanel" hidden>
+      <details><summary>Quanto custa a gestão?</summary><p>Você paga uma porcentagem sobre o que o imóvel render, sem mensalidade e sem custo fixo. O percentual depende do imóvel e do que ele precisa pra entrar no ar: o Bruno informa na avaliação, sem compromisso.</p></details>
+      <details><summary>E se o hóspede danificar alguma coisa?</summary><p>Toda saída tem vistoria. Se houver dano, o Bruno registra com fotos, trata com o hóspede e aciona o AirCover, a proteção do Airbnb para anfitriões.</p></details>
+      <details><summary>Quem paga a limpeza?</summary><p>O hóspede. A taxa de limpeza é cobrada na própria reserva do Airbnb e cobre a limpeza e a troca de enxoval a cada saída.</p></details>
+      <details><summary>Como eu recebo o dinheiro?</summary><p>Os pagamentos das reservas passam pelo Airbnb e você recebe com o extrato do período: reservas, valores e o percentual da gestão. A forma de repasse fica combinada em contrato.</p></details>
+      <details><summary>Posso usar o imóvel quando quiser?</summary><p>Pode. É só avisar as datas com antecedência que o Bruno bloqueia o calendário pra você.</p></details>
+      <details><summary>Preciso mobiliar ou reformar antes?</summary><p>Na avaliação o Bruno diz o que o imóvel precisa pra entrar no ar bem posicionado: enxoval, ajustes, fotos e anúncio ficam com ele.</p></details>
+      </div>
+      <div class="painel" data-painel="corr" role="tabpanel" hidden>
+      <details><summary>O Bruno trabalha com venda e locação anual?</summary><p>Sim. Além da curta temporada, o Bruno atua como corretor (CRECI-SC 72771-F) em compra, venda e locação anual em Balneário Camboriú e região.</p></details>
+      <details><summary>Quero comprar pra investir na temporada. Ele ajuda?</summary><p>Sim. Como ele já opera imóveis no Airbnb em BC, consegue mostrar o que costuma funcionar na temporada em cada região antes de você comprar.</p></details>
+      <details><summary>Como começo?</summary><p>Pelo WhatsApp. Diga se quer comprar, vender ou alugar por ano e descreva o imóvel ou o que procura.</p></details>
+      </div>
     </div>
   </div>
 </section>
@@ -728,7 +876,6 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 <section class="final">
   <img src="img/x-reveillon.webp" alt="" loading="lazy">
   <div class="wrap revelar">
-    <img class="final-logo" src="img/logo-preto.webp" alt="Bruno Fogaça, Corretor de Imóveis" loading="lazy">
     <span class="kicker">Balneário Camboriú</span>
     <h2>Sua próxima estadia frente mar <em>começa com uma mensagem.</em></h2>
     <p class="lead">Datas, valores ou gestão do seu imóvel: fale direto com o Bruno.</p>
@@ -736,14 +883,14 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
       <a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener">Chamar no WhatsApp</a>
       <a class="btn btn-ghost" href="https://www.airbnb.com.br/users/show/273835005" target="_blank" rel="noopener">Ver no Airbnb</a>
     </div>
-    <div class="rapido"><img src="img/bruno-rosto.webp" alt="">O Bruno responde em até 1 hora</div>
+    <div class="rapido">Responde em até 1 hora</div>
   </div>
 </section>
 </main>
 
 <footer class="rod">
   <div class="wrap">
-    <div class="assina"><img src="img/logo-preto.webp" alt="" loading="lazy"><span>© 2026 Bruno Fogaça · Corretor de Imóveis CRECI-SC 72771-F · Balneário Camboriú, SC</span></div>
+    <div>© 2026 Bruno Fogaça · Corretor de Imóveis CRECI-SC 72771-F · Balneário Camboriú, SC</div>
     <nav>
       <a href="https://www.instagram.com/brunofogacacorretor/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.youtube.com/@brunofogacacorretor" target="_blank" rel="noopener">YouTube</a>
@@ -755,6 +902,11 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 
 <a class="zap" id="zap" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener" aria-label="Falar com o Bruno no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a>
 
+<div class="barra" id="barra">
+  <a class="btn btn-champ" href="#avaliar">Avaliar meu imóvel</a>
+  <a class="btn btn-go" href="https://wa.me/5547999362004?text=Ol%C3%A1%20Bruno!%20Vi%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener" aria-label="Falar com o Bruno no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a>
+</div>
+
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Vídeo">
   <button type="button" id="fechar" aria-label="Fechar vídeo">×</button>
   <video id="mvid" controls playsinline></video>
@@ -763,18 +915,9 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
 <script>
 (() => {
   const topo = document.getElementById('topo'), zap = document.getElementById('zap');
-  const rolar = () => { const y = scrollY; topo.classList.toggle('cheio', y > 40); zap.classList.toggle('vis', y > innerHeight * .8); };
+  const barra = document.getElementById('barra');
+  const rolar = () => { const y = scrollY; topo.classList.toggle('cheio', y > 40); zap.classList.toggle('vis', y > innerHeight * .8); barra.classList.toggle('vis', y > innerHeight * .6); };
   addEventListener('scroll', rolar, { passive: true }); rolar();
-
-  // vídeo do topo: versão vertical no celular, horizontal no computador; parado se o usuário pede menos movimento
-  const hv = document.getElementById('heroV');
-  if (hv && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const m = matchMedia('(max-width:760px)').matches;
-    hv.poster = m ? 'img/hero-video-m.webp' : 'img/hero-video.webp';
-    hv.src = m ? 'video/hero-m.mp4' : 'video/hero.mp4';
-    hv.addEventListener('playing', () => hv.classList.add('pronto'), { once: true });
-    hv.play().catch(() => {});
-  }
 
   // revelar com cascata
   const els = document.querySelectorAll('.revelar');
@@ -784,13 +927,53 @@ footer.rod .assina img{width:54px;height:54px;border-radius:50%;flex:none}
     els.forEach(el => io.observe(el));
   } else els.forEach(el => el.classList.add('on'));
 
-  // filtro de avaliações
-  const bts = document.querySelectorAll('.filtros button'), revs = document.querySelectorAll('.rev');
-  bts.forEach(b => b.addEventListener('click', () => {
-    bts.forEach(x => x.setAttribute('aria-pressed', x === b));
-    const f = b.dataset.f;
-    revs.forEach(r => r.hidden = f !== 'todas' && !r.dataset.t.split(' ').includes(f));
-  }));
+  // origem do contato: marca a mensagem do WhatsApp com de onde a pessoa veio
+  const q = new URLSearchParams(location.search), ref = document.referrer;
+  let origem = q.get('utm_source') || (q.get('gclid') ? 'anúncio do Google' : q.get('fbclid') ? 'Instagram/Facebook' : /google\./.test(ref) ? 'Google' : /instagram|facebook/.test(ref) ? 'Instagram/Facebook' : '');
+  try { if (origem) sessionStorage.setItem('origem', origem); else origem = sessionStorage.getItem('origem') || ''; } catch (e) {}
+  const zapComOrigem = u => origem ? u.replace('Ol%C3%A1%20Bruno!', 'Ol%C3%A1%20Bruno!%20(Vim%20pelo%20' + encodeURIComponent(origem) + ')') : u;
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a => { a.href = zapComOrigem(a.href); a.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'whatsapp', texto: a.textContent.trim().slice(0, 40) })); });
+
+  // filtro de hospedagens por região e tamanho
+  let reg = 'todas', hosp = 0;
+  const itens = document.querySelectorAll('[data-regiao]'), vazio = document.getElementById('vazio');
+  const filtrar = () => {
+    let n = 0;
+    itens.forEach(el => { const h = +el.dataset.hosp; const okG = !hosp || (hosp === 6 ? h <= 6 : hosp === 8 ? h >= 7 && h <= 9 : h >= 10); const ok = (reg === 'todas' || el.dataset.regiao === reg) && okG; el.hidden = !ok; if (ok) { n++; el.classList.add('on'); } });
+    vazio.classList.toggle('on', n === 0);
+  };
+  const grupoBotoes = (sel, fn) => { const bs = document.querySelectorAll(sel); bs.forEach(b => b.addEventListener('click', () => { bs.forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b); filtrar(); })); };
+  grupoBotoes('.regioes button', b => reg = b.dataset.r);
+  grupoBotoes('.tamanhos button', b => hosp = +b.dataset.g);
+  // contagem por região
+  document.querySelectorAll('.regioes button').forEach(b => { if (b.dataset.r === 'todas') return; const c = document.querySelectorAll('[data-regiao="' + b.dataset.r + '"]').length; b.querySelector('span').textContent += ' · ' + c + (c === 1 ? ' imóvel' : ' imóveis'); });
+
+  // filtro de avaliações + mostrar 6 de cada vez
+  const bts = document.querySelectorAll('.filtros button'), revs = [...document.querySelectorAll('.rev')], mais = document.getElementById('maisRev');
+  let f = 'todas', abertas = false;
+  const mostrar = () => {
+    let i = 0;
+    revs.forEach(r => { const ok = f === 'todas' || r.dataset.t.split(' ').includes(f); r.hidden = !ok; r.classList.toggle('extra', ok && !abertas && ++i > 6); if (ok && abertas) i++; });
+    const total = revs.filter(r => !r.hidden).length;
+    mais.hidden = abertas || total <= 6;
+    mais.textContent = 'Ver mais avaliações (' + (total - 6) + ')';
+  };
+  bts.forEach(b => b.addEventListener('click', () => { bts.forEach(x => x.setAttribute('aria-pressed', x === b)); f = b.dataset.f; mostrar(); }));
+  mais.addEventListener('click', () => { abertas = true; mostrar(); });
+  mostrar();
+
+  // formulário de avaliação do imóvel -> WhatsApp
+  document.getElementById('formAval').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const txt = 'Olá Bruno!' + (origem ? ' (Vim pelo ' + origem + ')' : '') + ' Quero uma avaliação do meu imóvel pra locação de temporada.\n\nPrédio/endereço: ' + d.get('predio') + '\nRegião: ' + d.get('regiao') + '\nQuartos: ' + d.get('quartos') + (d.get('nome') ? '\nNome: ' + d.get('nome') : '');
+    (window.dataLayer = window.dataLayer || []).push({ event: 'avaliacao_imovel' });
+    window.open('https://wa.me/5547999362004?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+  });
+
+  // FAQ em abas
+  const abas = document.querySelectorAll('.abas button');
+  abas.forEach(b => b.addEventListener('click', () => { abas.forEach(x => x.setAttribute('aria-selected', x === b)); document.querySelectorAll('.painel').forEach(p => p.hidden = p.dataset.painel !== b.dataset.aba); }));
 
   // reels: prévia ao passar o mouse, modal com som ao clicar
   const modal = document.getElementById('modal'), mvid = document.getElementById('mvid');
